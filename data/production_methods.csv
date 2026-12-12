@@ -1,0 +1,21 @@
+method_id,name,description,fermentation_temp_c,fermentation_duration_days
+1,Classic Dry,Метод сухого брожения,18.00,14
+2,Cool Fermentation,Низкотемпературное брожение,15.00,21
+3,Skin Contact,\N,22.00,10
+4,Carbonic Maceration,Углекислотная мацерация,28.00,8
+5,Malolactic Fermentation,Яблочно-молочное брожение,20.00,30
+6,Oak Aging,Выдержка в дубе,19.00,180
+7,Stainless Steel,Ферментация в стальных ёмкостях,\N,16
+8,Late Harvest,Метод позднего сбора,16.00,25
+9,Sparkling Method,Вторичное брожение для игристого вина,12.00,60
+10,Rosé Short Maceration,Короткая мацерация для розе,18.00,5
+11,Whole Cluster,Ферментация целыми гроздями,21.00,\N
+12,Extended Maceration,Длительная мацерация,24.00,25
+13,Wild Yeast,Брожение на диких дрожжах,18.00,20
+14,Fortified Style,Креплёный стиль,25.00,18
+15,Sur Lie,Выдержка на осадке,16.00,90
+16,Amphora Aging,Выдержка в амфоре,18.00,120
+17,Partial Oak,Частичное использование дуба,19.00,75
+18,Blanc de Blancs,Игристый стиль из белого винограда,11.00,55
+19,Blanc de Noirs,Игристый стиль из красного винограда,12.00,55
+20,Reserve Blend,Купаж резервных вин,18.00,30

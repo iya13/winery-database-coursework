@@ -159,3 +159,5 @@ INSERT INTO orders (order_id, client_id, order_date, status, payment_method) VAL
 INSERT INTO order_items (order_id, product_id, quantity, unit_price) VALUES
 (5, 1, 2, 1500.00),
 (6, 2, 4, 1200.00);
+
+SELECT setval(pg_get_serial_sequence('orders', 'order_id'), (SELECT MAX(order_id) FROM orders), true);

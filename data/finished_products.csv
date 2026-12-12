@@ -1,0 +1,21 @@
+product_id,batch_id,warehouse_id,name,wine_type,bottling_year,bottle_volume_l,alcohol_percent,price,stock_quantity
+1,1,1,UCI Red Wine Sample 001,Red Dry,2024,0.75,9.40,8.99,40
+2,2,1,UCI Red Wine Sample 002,Red Dry,2024,0.75,9.80,11.34,57
+3,3,1,UCI Red Wine Sample 003,Red Dry,2024,0.75,9.80,13.69,74
+4,4,2,UCI Red Wine Sample 004,Red Dry,2024,0.75,9.80,16.04,91
+5,5,2,UCI Red Wine Sample 005,Red Dry,2024,0.75,9.40,18.39,108
+6,6,4,UCI Red Wine Sample 006,Red Dry,2024,0.75,9.40,20.74,125
+7,7,6,UCI Red Wine Sample 007,Red Dry,2024,0.75,9.40,23.09,142
+8,8,8,UCI Red Wine Sample 008,Red Dry,2024,0.75,10.00,25.44,159
+9,9,9,UCI Red Wine Sample 009,Red Dry,2024,0.75,9.50,27.79,176
+10,10,10,UCI Red Wine Sample 010,Red Dry,2024,0.75,10.50,30.14,193
+11,11,10,UCI Red Wine Sample 011,Red Dry,2024,0.75,9.20,32.49,210
+12,12,12,UCI Red Wine Sample 012,Red Dry,2024,0.75,10.50,34.84,227
+13,13,13,UCI Red Wine Sample 013,Red Dry,2024,0.75,9.90,37.19,244
+14,14,14,UCI Red Wine Sample 014,Red Dry,2024,0.75,9.10,39.54,261
+15,15,15,UCI Red Wine Sample 015,Red Dry,2024,0.75,9.20,41.89,278
+16,16,15,UCI Red Wine Sample 016,Red Dry,2024,0.75,9.20,44.24,295
+17,17,17,UCI Red Wine Sample 017,Red Dry,2024,0.75,10.50,46.59,52
+18,18,18,UCI Red Wine Sample 018,Red Dry,2024,0.75,9.30,48.94,69
+19,19,19,UCI Red Wine Sample 019,Red Dry,2024,0.75,9.00,51.29,86
+20,20,20,UCI Red Wine Sample 020,Red Dry,2024,0.75,9.20,53.64,103

@@ -87,7 +87,7 @@ ORDER BY gap DESC, product_id;
 
 SELECT o.order_id, o.client_id, c.client_name,
     o.order_date,
-    LAG(o.order_date, 1, NULL) OVER(PARTITION BY o.client_id ORDER BY o.order_date) AS prev_order,
+    LAG(o.order_date, 1, NULL) OVER(PARTITION BY o.client_id ORDER BY o.order_date, o.order_id) AS prev_order,
     o.order_date - (LAG(o.order_date, 1, NULL) OVER(PARTITION BY o.client_id ORDER BY o.order_date, o.order_id)) AS gap_days
 FROM orders AS o
 LEFT JOIN clients AS c --у заказа всегда есть клиент, но у клиента может не быть заказа 

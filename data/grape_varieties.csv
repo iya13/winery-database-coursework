@@ -1,0 +1,21 @@
+variety_id,name,color,sugar_content_percent
+1,White Blend,White,\N
+2,Portuguese Red,Red,22.00
+3,Pinot Gris,White,19.50
+4,Riesling,White,19.00
+5,Pinot Noir,Red,21.00
+6,Tempranillo-Merlot,Red,22.50
+7,Frappato,Red,21.00
+8,Gewürztraminer,White,\N
+9,Cabernet Sauvignon,Red,23.00
+10,Nerello Mascalese,Red,21.50
+11,Merlot,Red,21.00
+12,Chardonnay,White,20.50
+13,Sauvignon Blanc,White,19.50
+14,Syrah,Red,22.00
+15,Zinfandel,Red,23.00
+16,Sangiovese,Red,22.00
+17,Malbec,Red,22.50
+18,Grenache,Red,22.00
+19,Chenin Blanc,White,20.00
+20,Viognier,White,\N

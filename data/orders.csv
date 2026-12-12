@@ -1,0 +1,21 @@
+order_id,client_id,order_date,status,payment_method
+1,1,2024-03-01,Delivered,Card
+2,2,2024-02-04,Processing,Bank Transfer
+3,3,2024-03-07,Assembled,Cash
+4,4,2024-04-10,Shipped,Online
+5,5,2024-05-13,Cancelled,\N
+6,5,2024-06-16,Delivered,Bank Transfer
+7,7,2024-01-19,Processing,Cash
+8,7,2024-02-22,Assembled,Online
+9,9,2024-03-25,Shipped,Card
+10,10,2024-04-01,Cancelled,Bank Transfer
+11,11,2024-05-04,Delivered,Cash
+12,12,2024-06-07,Processing,\N
+13,13,2024-01-10,Assembled,Card
+14,14,2024-02-13,Shipped,Bank Transfer
+15,15,2024-03-16,Cancelled,Cash
+16,15,2024-04-19,Delivered,Online
+17,17,2024-05-22,Processing,Card
+18,18,2024-06-25,Assembled,Bank Transfer
+19,19,2024-01-01,Shipped,Cash
+20,20,2024-02-04,Cancelled,Online

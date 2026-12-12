@@ -1,0 +1,21 @@
+warehouse_id,location,capacity_l
+1,"Moscow, Warehouse 1",120000.00
+2,"Tallinn, Estonia",95000.00
+3,"Vilnius, Lithuania",110000.00
+4,"Berlin, Germany",180000.00
+5,"Paris, France",160000.00
+6,"Milan, Italy",145000.00
+7,"Madrid, Spain",130000.00
+8,"Lisbon, Portugal",90000.00
+9,"Vienna, Austria",100000.00
+10,"Prague, Czechia",85000.00
+11,"Warsaw, Poland",125000.00
+12,"Helsinki, Finland",70000.00
+13,"Stockholm, Sweden",105000.00
+14,"Copenhagen, Denmark",80000.00
+15,"Amsterdam, Netherlands",115000.00
+16,"Brussels, Belgium",90000.00
+17,"Zurich, Switzerland",75000.00
+18,"London, United Kingdom",200000.00
+19,"Dublin, Ireland",65000.00
+20,"Athens, Greece",80000.00
